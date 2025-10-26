@@ -1,0 +1,50 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #ecf0f1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.profile-card {
+    background-color: white;
+    padding: 30px; 
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #007bff; 
+    margin-bottom: 20px;
+}
+h1 {
+    font-size: 26px; 
+    color: #2c3e50;
+    margin-bottom: 5px; 
+}
+.bio {
+    font-size: 15px; 
+    color: #7f8c8d; 
+    line-height: 1.6;
+    margin: 15px 0 30px 0; 
+}
+button {
+    color: white; 
+    padding: 12px 25px; 
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px; 
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 10px; 
+}
+button:hover {
+    background-color: #0056b3 !important; 
+    transform: translateY(-2px); 
+}
